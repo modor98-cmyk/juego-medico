@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego Médico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="font-family: monospace; text-align: center; background: #2b2b2b; color: white;">
+    <h1>Tu Doctor</h1>
+
+    <div class="contenedor-avatar">
+        <div class="capa cuerpo"></div>
+        <div class="capa bata"></div>
+        <div class="capa accesorio"></div>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <h2>Tus DocCoins: <span id="contador-monedas">0</span></h2>
+        <button onclick="ganarMonedas()" style="padding: 10px; background: #4caf50; color: white; border: none; cursor: pointer;">
+            Completar Procedimiento (+10 Monedas)
+        </button>
+        <button onclick="comprarEstetoscopio()" style="padding: 10px; background: #2196f3; color: white; border: none; cursor: pointer; margin-left: 10px;">
+            Comprar Estetoscopio (20 Monedas)
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
